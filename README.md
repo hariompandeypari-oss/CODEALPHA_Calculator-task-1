@@ -12,7 +12,7 @@ Features
 
 
 
-Example Output RUN IN DEV C+++
+Example Output RUN IN DEV C++
 =================================
        SMART CALCULATOR
 =================================
