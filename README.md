@@ -9,6 +9,34 @@ Features
 6. Exit option
 7. Division by zero handling
 8. Continuous calculation
+  
+# Smart Calculator in C
+
+## About
+A menu-driven calculator developed using C programming.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Modulus
+- Division by zero handling
+
+## Concepts Used
+- Switch Case
+- Do While Loop
+- If Else
+- Functions
+
+## Language
+C Programming
+
+## Developed By
+Hari Om Pandey
+
+## Internship
+CodeAlpha Internship
 
 
 
