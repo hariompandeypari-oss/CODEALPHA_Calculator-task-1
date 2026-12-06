@@ -1,5 +1,5 @@
 # CODEALPHA_Calculator-task-1
-🟢 TASK 1: Advanced Calculator in C
+TASK 1: Advanced Calculator in C
 Features
 1. Addition (+)
 2. Subtraction (-)
